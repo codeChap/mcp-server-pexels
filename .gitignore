@@ -1,0 +1,14 @@
+/target
+
+# Secrets / credentials (never commit these)
+*.env
+*.pem
+*.key
+config.toml
+credentials.json
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+*~
