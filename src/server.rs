@@ -32,7 +32,11 @@ impl PexelsServer {
         Ok(())
     }
 
-    fn push_opt<T: ToString>(query: &mut Vec<(&'static str, String)>, key: &'static str, val: Option<T>) {
+    fn push_opt<T: ToString>(
+        query: &mut Vec<(&'static str, String)>,
+        key: &'static str,
+        val: Option<T>,
+    ) {
         if let Some(v) = val {
             query.push((key, v.to_string()));
         }
